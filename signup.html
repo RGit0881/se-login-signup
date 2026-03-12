@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup | SE Login Signup</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="form-card" aria-labelledby="signup-title">
+      <div class="form-header">
+        <p class="eyebrow">Create Account</p>
+        <h1 id="signup-title">Signup</h1>
+        <p class="form-intro">Fill in the details below to register a new account.</p>
+      </div>
+
+      <form class="auth-form" action="#" method="post">
+        <label for="first-name">First Name</label>
+        <input id="first-name" name="firstName" type="text" placeholder="Enter your first name" required>
+
+        <label for="last-name">Last Name</label>
+        <input id="last-name" name="lastName" type="text" placeholder="Enter your last name" required>
+
+        <label for="signup-user-id">User ID</label>
+        <input id="signup-user-id" name="userId" type="text" placeholder="Choose a user ID" required>
+
+        <label for="signup-password">Password</label>
+        <input id="signup-password" name="password" type="password" placeholder="Create a password" required>
+
+        <button type="submit">Submit</button>
+      </form>
+
+      <p class="form-footer">
+        Already have an account?
+        <a href="login.html">Login</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
